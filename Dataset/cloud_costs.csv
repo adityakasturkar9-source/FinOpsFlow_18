@@ -1,0 +1,121 @@
+record_id,date,cloud_provider,service,region,team,environment,usage_quantity,usage_unit,cost_usd,transactions
+CF-0001,2026-09-01,AWS,Data Transfer,asia-south1,Engineering,Development,2107.24,GB,52.77,25828
+CF-0002,2026-09-01,Azure,Bandwidth,asia-south1,Finance,Testing,427.94,GB,17.43,23688
+CF-0003,2026-09-02,Azure,Blob Storage,us-east-1,Finance,Testing,4131.53,GB-month,109.65,19494
+CF-0004,2026-09-03,Azure,Virtual Machines,us-east-1,Marketing,Testing,762.1,compute-hour,178.27,2382
+CF-0005,2026-09-04,AWS,Data Transfer,asia-south1,Engineering,Production,2684.71,GB,380.58,29135
+CF-0006,2026-09-04,GCP,Compute Engine,us-west-2,Engineering,Development,223.43,compute-hour,81.63,1792
+CF-0007,2026-09-05,GCP,Cloud SQL,us-west-2,Finance,Development,317.09,instance-hour,159.08,10111
+CF-0008,2026-09-06,GCP,Compute Engine,central-india,Analytics,Testing,281.53,compute-hour,69.46,14533
+CF-0009,2026-09-07,GCP,Cloud Storage,us-east-1,Finance,Development,1630.6,GB-month,100.99,21157
+CF-0010,2026-09-07,Azure,Bandwidth,eu-west-1,Engineering,Testing,2063.36,GB,41.73,9005
+CF-0011,2026-09-08,GCP,Compute Engine,eu-west-1,Analytics,Testing,631.88,compute-hour,163.39,23714
+CF-0012,2026-09-09,AWS,Data Transfer,central-india,Engineering,Development,462.4,GB,12.48,17277
+CF-0013,2026-09-10,Azure,Azure SQL,asia-south1,Engineering,Testing,569.6,instance-hour,252.35,17174
+CF-0014,2026-09-10,Azure,Azure SQL,us-east-1,Marketing,Testing,99.72,instance-hour,32.45,9466
+CF-0015,2026-09-11,GCP,Compute Engine,us-west-2,Engineering,Testing,287.15,compute-hour,11.93,25675
+CF-0016,2026-09-12,GCP,Cloud Storage,eu-west-1,Engineering,Development,2829.46,GB-month,167.03,20026
+CF-0017,2026-09-13,GCP,Cloud SQL,central-india,Engineering,Development,186.86,instance-hour,21.61,24513
+CF-0018,2026-09-13,AWS,EC2,asia-south1,Marketing,Testing,229.02,compute-hour,43.54,14125
+CF-0019,2026-09-14,GCP,Compute Engine,central-india,Marketing,Development,404.82,compute-hour,72.52,13661
+CF-0020,2026-09-15,GCP,Cloud SQL,asia-south1,Engineering,Testing,155.52,instance-hour,99.12,3085
+CF-0021,2026-09-16,Azure,Bandwidth,central-india,Marketing,Development,2909.07,GB,264.03,8343
+CF-0022,2026-09-16,AWS,RDS,asia-south1,Engineering,Testing,141.69,instance-hour,85.32,8531
+CF-0023,2026-09-17,AWS,S3,asia-south1,Analytics,Testing,2938.18,GB-month,45.66,9525
+CF-0024,2026-09-18,Azure,Bandwidth,us-east-1,Finance,Development,1324.67,GB,100.97,21724
+CF-0025,2026-09-19,AWS,RDS,us-east-1,Marketing,Development,346.12,instance-hour,45.67,2991
+CF-0026,2026-09-19,AWS,S3,us-east-1,Engineering,Development,606.67,GB-month,28.67,4763
+CF-0027,2026-09-20,GCP,Compute Engine,us-west-2,Finance,Testing,377.5,compute-hour,83.15,17641
+CF-0028,2026-09-21,AWS,EC2,us-east-1,Finance,Development,726.19,compute-hour,52.56,14727
+CF-0029,2026-09-22,AWS,S3,asia-south1,Engineering,Development,2901.47,GB-month,117.25,28165
+CF-0030,2026-09-22,GCP,Cloud Storage,eu-west-1,Engineering,Development,2250.67,GB-month,29.93,15859
+CF-0031,2026-09-23,Azure,Bandwidth,us-east-1,Finance,Development,1684.41,GB,44.51,4637
+CF-0032,2026-09-24,Azure,Azure SQL,us-east-1,Engineering,Production,545.28,instance-hour,647.61,19952
+CF-0033,2026-09-25,AWS,EC2,asia-south1,Finance,Testing,129.93,compute-hour,27.05,7291
+CF-0034,2026-09-25,Azure,Blob Storage,us-west-2,Finance,Development,1653.98,GB-month,114.41,24343
+CF-0035,2026-09-26,Azure,Blob Storage,asia-south1,Marketing,Testing,4686.61,GB-month,70.49,8050
+CF-0036,2026-09-27,Azure,Virtual Machines,us-west-2,Engineering,Testing,813.34,compute-hour,222.17,29775
+CF-0037,2026-09-28,GCP,Network Egress,us-west-2,Finance,Production,981.99,GB,138.27,15806
+CF-0038,2026-09-28,Azure,Azure SQL,central-india,Engineering,Testing,557.95,instance-hour,123.81,3286
+CF-0039,2026-09-29,AWS,Data Transfer,eu-west-1,Analytics,Production,2501.78,GB,120.07,4121
+CF-0040,2026-09-30,GCP,Compute Engine,us-west-2,Marketing,Testing,257.15,compute-hour,32.43,26299
+CF-0041,2026-10-01,GCP,Network Egress,us-west-2,Finance,Development,474.5,GB,8.23,15271
+CF-0042,2026-10-02,AWS,EC2,us-west-2,Analytics,Production,197.47,compute-hour,86.11,20490
+CF-0043,2026-10-02,GCP,Cloud SQL,asia-south1,Marketing,Development,594.64,instance-hour,424.64,6393
+CF-0044,2026-10-03,AWS,RDS,eu-west-1,Analytics,Development,673.64,instance-hour,296.07,4150
+CF-0045,2026-10-04,GCP,Cloud Storage,us-east-1,Engineering,Development,4782.55,GB-month,139.59,20054
+CF-0046,2026-10-05,GCP,Network Egress,central-india,Analytics,Development,1920.23,GB,50.25,16878
+CF-0047,2026-10-05,GCP,Compute Engine,asia-south1,Engineering,Production,576.83,compute-hour,439.22,29003
+CF-0048,2026-10-06,GCP,Network Egress,central-india,Engineering,Development,102.62,GB,2.72,23650
+CF-0049,2026-10-07,AWS,Data Transfer,us-west-2,Finance,Development,1615.77,GB,119.85,7362
+CF-0050,2026-10-08,GCP,Network Egress,asia-south1,Marketing,Production,1153.84,GB,102.56,12670
+CF-0051,2026-10-08,AWS,RDS,eu-west-1,Finance,Production,238.62,instance-hour,112.03,13889
+CF-0052,2026-10-09,GCP,Cloud SQL,eu-west-1,Finance,Testing,122.6,instance-hour,51.38,3605
+CF-0053,2026-10-10,Azure,Virtual Machines,us-east-1,Finance,Production,215.1,compute-hour,161.81,9654
+CF-0054,2026-10-11,Azure,Virtual Machines,us-east-1,Engineering,Development,192.39,compute-hour,8.14,5031
+CF-0055,2026-10-11,GCP,Compute Engine,us-east-1,Analytics,Testing,572.92,compute-hour,143.45,2074
+CF-0056,2026-10-12,GCP,Cloud Storage,eu-west-1,Engineering,Testing,4387.52,GB-month,190.24,15383
+CF-0057,2026-10-13,Azure,Virtual Machines,central-india,Analytics,Testing,299.51,compute-hour,63.99,7483
+CF-0058,2026-10-14,GCP,Cloud Storage,us-west-2,Analytics,Production,2666.39,GB-month,75.41,11521
+CF-0059,2026-10-14,AWS,Data Transfer,us-east-1,Analytics,Development,342.38,GB,33.21,27782
+CF-0060,2026-10-15,GCP,Network Egress,us-west-2,Finance,Production,2349.46,GB,285.16,24159
+CF-0061,2026-10-16,Azure,Bandwidth,asia-south1,Analytics,Testing,1566.96,GB,105.93,16314
+CF-0062,2026-10-17,GCP,Cloud Storage,asia-south1,Engineering,Testing,1405.67,GB-month,19.7,19367
+CF-0063,2026-10-17,Azure,Blob Storage,us-east-1,Engineering,Development,1900.81,GB-month,64.6,7360
+CF-0064,2026-10-18,GCP,Cloud Storage,central-india,Engineering,Production,1554.69,GB-month,167.45,20729
+CF-0065,2026-10-19,GCP,Network Egress,eu-west-1,Engineering,Testing,1629.53,GB,109.19,10186
+CF-0066,2026-10-20,Azure,Azure SQL,us-west-2,Finance,Development,485.07,instance-hour,167.33,16215
+CF-0067,2026-10-20,AWS,RDS,us-east-1,Analytics,Development,630.86,instance-hour,132.57,20996
+CF-0068,2026-10-21,GCP,Cloud SQL,asia-south1,Analytics,Development,134.08,instance-hour,121.3,21908
+CF-0069,2026-10-22,GCP,Compute Engine,eu-west-1,Finance,Production,574.95,compute-hour,371.85,24126
+CF-0070,2026-10-23,GCP,Network Egress,eu-west-1,Finance,Production,1790.72,GB,70.3,7974
+CF-0071,2026-10-23,Azure,Azure SQL,us-east-1,Analytics,Production,446.36,instance-hour,347.75,17166
+CF-0072,2026-10-24,GCP,Cloud SQL,asia-south1,Finance,Testing,394.98,instance-hour,166.74,24077
+CF-0073,2026-10-25,AWS,Data Transfer,eu-west-1,Analytics,Testing,308.74,GB,16.8,3954
+CF-0074,2026-10-26,GCP,Cloud Storage,eu-west-1,Finance,Production,1734.83,GB-month,178.64,20301
+CF-0075,2026-10-26,GCP,Network Egress,asia-south1,Engineering,Testing,977.6,GB,20.92,11243
+CF-0076,2026-10-27,GCP,Compute Engine,us-east-1,Finance,Development,406.66,compute-hour,157.82,13418
+CF-0077,2026-10-28,AWS,RDS,eu-west-1,Finance,Development,386.8,instance-hour,162.91,23518
+CF-0078,2026-10-29,Azure,Bandwidth,us-east-1,Marketing,Testing,399.51,GB,26.82,28560
+CF-0079,2026-10-29,GCP,Cloud SQL,us-east-1,Analytics,Development,519.1,instance-hour,55.35,17853
+CF-0080,2026-10-30,AWS,S3,asia-south1,Finance,Development,2346.89,GB-month,90.45,9213
+CF-0081,2026-10-31,AWS,S3,central-india,Finance,Testing,641.88,GB-month,31.69,23548
+CF-0082,2026-11-01,AWS,Data Transfer,asia-south1,Engineering,Testing,363.94,GB,28.0,25188
+CF-0083,2026-11-02,AWS,RDS,us-east-1,Marketing,Development,654.1,instance-hour,79.18,3168
+CF-0084,2026-11-02,AWS,EC2,central-india,Analytics,Testing,258.56,compute-hour,84.68,23414
+CF-0085,2026-11-03,AWS,RDS,eu-west-1,Analytics,Production,113.06,instance-hour,109.44,660
+CF-0086,2026-11-04,GCP,Network Egress,eu-west-1,Analytics,Production,218.83,GB,31.76,25557
+CF-0087,2026-11-05,GCP,Network Egress,us-east-1,Finance,Testing,2522.04,GB,34.43,21094
+CF-0088,2026-11-05,Azure,Virtual Machines,us-east-1,Analytics,Testing,696.15,compute-hour,162.46,15383
+CF-0089,2026-11-06,AWS,Data Transfer,central-india,Analytics,Testing,619.47,GB,17.88,22171
+CF-0090,2026-11-07,AWS,RDS,central-india,Finance,Testing,114.88,instance-hour,49.64,18540
+CF-0091,2026-11-08,AWS,EC2,us-west-2,Finance,Development,238.5,compute-hour,18.31,21432
+CF-0092,2026-11-08,GCP,Compute Engine,us-west-2,Finance,Development,727.26,compute-hour,249.14,14027
+CF-0093,2026-11-09,GCP,Cloud SQL,central-india,Analytics,Production,272.86,instance-hour,253.85,28407
+CF-0094,2026-11-10,Azure,Azure SQL,us-west-2,Marketing,Development,175.0,instance-hour,93.66,28247
+CF-0095,2026-11-11,GCP,Cloud Storage,eu-west-1,Engineering,Production,757.06,GB-month,33.93,4016
+CF-0096,2026-11-11,AWS,S3,asia-south1,Engineering,Testing,3209.68,GB-month,81.0,18524
+CF-0097,2026-11-12,AWS,S3,eu-west-1,Analytics,Testing,1653.5,GB-month,16.1,17855
+CF-0098,2026-11-13,AWS,S3,central-india,Engineering,Production,2905.04,GB-month,208.56,7154
+CF-0099,2026-11-14,Azure,Azure SQL,central-india,Marketing,Development,282.38,instance-hour,219.22,19746
+CF-0100,2026-11-14,Azure,Azure SQL,us-east-1,Engineering,Development,310.82,instance-hour,167.53,18967
+CF-0101,2026-11-15,GCP,Cloud SQL,central-india,Finance,Production,402.33,instance-hour,342.93,27671
+CF-0102,2026-11-16,AWS,Data Transfer,us-west-2,Engineering,Development,1507.72,GB,40.89,25202
+CF-0103,2026-11-17,AWS,EC2,eu-west-1,Finance,Testing,324.49,compute-hour,43.51,2139
+CF-0104,2026-11-17,Azure,Virtual Machines,asia-south1,Engineering,Production,111.75,compute-hour,76.07,22409
+CF-0105,2026-11-18,GCP,Network Egress,central-india,Engineering,Testing,1822.48,GB,34.44,5031
+CF-0106,2026-11-19,Azure,Blob Storage,central-india,Finance,Production,3883.31,GB-month,186.02,29866
+CF-0107,2026-11-20,GCP,Cloud SQL,us-east-1,Marketing,Testing,490.17,instance-hour,35.47,11941
+CF-0108,2026-11-20,GCP,Compute Engine,asia-south1,Marketing,Development,232.73,compute-hour,102.43,5330
+CF-0109,2026-11-21,GCP,Network Egress,eu-west-1,Marketing,Production,2971.45,GB,137.4,25252
+CF-0110,2026-11-22,Azure,Blob Storage,eu-west-1,Engineering,Production,3801.12,GB-month,225.85,2861
+CF-0111,2026-11-23,Azure,Blob Storage,eu-west-1,Analytics,Production,4544.81,GB-month,104.24,5837
+CF-0112,2026-11-23,Azure,Virtual Machines,us-east-1,Engineering,Production,569.16,compute-hour,242.54,14960
+CF-0113,2026-11-24,AWS,EC2,us-west-2,Analytics,Testing,610.07,compute-hour,146.29,25385
+CF-0114,2026-11-25,Azure,Azure SQL,asia-south1,Finance,Development,314.63,instance-hour,176.87,2214
+CF-0115,2026-11-26,GCP,Cloud Storage,eu-west-1,Finance,Production,3866.28,GB-month,381.32,14735
+CF-0116,2026-11-26,Azure,Azure SQL,central-india,Finance,Production,624.18,instance-hour,380.62,17820
+CF-0117,2026-11-27,Azure,Blob Storage,eu-west-1,Marketing,Development,2052.91,GB-month,137.63,3596
+CF-0118,2026-11-28,Azure,Azure SQL,us-west-2,Analytics,Production,202.63,instance-hour,37.18,10496
+CF-0119,2026-11-29,Azure,Bandwidth,asia-south1,Engineering,Development,1815.51,GB,30.32,9572
+CF-0120,2026-11-30,Azure,Blob Storage,us-east-1,Marketing,Development,4910.85,GB-month,241.72,19196
