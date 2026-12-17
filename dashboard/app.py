@@ -30,3 +30,27 @@ with col3:
 # Display dataset
 st.header("Cloud Cost Data")
 st.dataframe(df.head())
+
+# Cloud Provider-wise Expenditure
+
+st.header("Cloud Provider-wise Expenditure")
+
+provider_cost = df.groupby("cloud_provider")["cost_usd"].sum()
+
+st.bar_chart(provider_cost)
+
+
+# Team-wise Cloud Expenditure
+
+st.header("Team-wise Cloud Expenditure")
+
+team_cost = df.groupby("team")["cost_usd"].sum()
+
+st.bar_chart(team_cost)
+# Service-wise Cloud Expenditure
+
+st.header("Service-wise Cloud Expenditure")
+
+service_cost = df.groupby("service")["cost_usd"].sum()
+
+st.bar_chart(service_cost)
