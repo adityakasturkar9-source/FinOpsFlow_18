@@ -7,6 +7,78 @@ st.subheader("Cloud Cost Intelligence Dashboard")
 
 # Load cleaned dataset
 df = pd.read_csv("Dataset/cleaned_cloud_costs.csv")
+# Interactive Filters
+st.header("Filter Cloud Cost Data")
+
+# Provider filter
+providers = ["All"] + sorted(df["cloud_provider"].unique().tolist())
+selected_provider = st.selectbox("Select Cloud Provider", providers)
+
+# Team filter
+teams = ["All"] + sorted(df["team"].unique().tolist())
+selected_team = st.selectbox("Select Team", teams)
+
+# Service filter
+services = ["All"] + sorted(df["service"].unique().tolist())
+selected_service = st.selectbox("Select Service", services)
+# Filter dataset
+filtered_df = df[
+    (df["cloud_provider"] == selected_provider) &
+    (df["team"] == selected_team) &
+    (df["service"] == selected_service)
+]
+
+# Display filtered data
+st.subheader("Filtered Cloud Cost Data")
+st.dataframe(filtered_df)
+
+# Apply filters
+filtered_df = df.copy()
+
+if selected_provider != "All":
+    filtered_df = filtered_df[
+        filtered_df["cloud_provider"] == selected_provider
+    ]
+
+if selected_team != "All":
+    filtered_df = filtered_df[
+        filtered_df["team"] == selected_team
+    ]
+
+if selected_service != "All":
+    filtered_df = filtered_df[
+        filtered_df["service"] == selected_service
+    ]
+
+# Display filtered data
+
+st.dataframe(filtered_df)
+# Cloud Provider-wise Cost Chart
+st.header("Cloud Provider-wise Expenditure")
+
+provider_cost = filtered_df.groupby("cloud_provider")["cost_usd"].sum()
+
+st.bar_chart(provider_cost)
+# Team-wise expenditure
+st.header("Team-wise Expenditure")
+
+team_cost = filtered_df.groupby("team")["cost_usd"].sum()
+st.bar_chart(team_cost)
+
+
+# Service-wise expenditure
+st.header("Service-wise Expenditure")
+
+service_cost = filtered_df.groupby("service")["cost_usd"].sum()
+st.bar_chart(service_cost)
+# Cost Summary
+st.header("Cloud Cost Summary")
+
+st.write("Highest spending team:", team_cost.idxmax())
+st.write("Highest spending service:", service_cost.idxmax())
+st.write("Highest spending provider:", provider_cost.idxmax())
+
+
 
 # Calculate KPIs
 total_cost = df["cost_usd"].sum()
@@ -35,8 +107,7 @@ st.dataframe(df.head())
 
 st.header("Cloud Provider-wise Expenditure")
 
-provider_cost = df.groupby("cloud_provider")["cost_usd"].sum()
-
+provider_cost = filtered_df.groupby("cloud_provider")["cost_usd"].sum()
 st.bar_chart(provider_cost)
 
 
@@ -44,13 +115,12 @@ st.bar_chart(provider_cost)
 
 st.header("Team-wise Cloud Expenditure")
 
-team_cost = df.groupby("team")["cost_usd"].sum()
-
+team_cost = filtered_df.groupby("team")["cost_usd"].sum()
 st.bar_chart(team_cost)
 # Service-wise Cloud Expenditure
 
 st.header("Service-wise Cloud Expenditure")
 
-service_cost = df.groupby("service")["cost_usd"].sum()
+service_cost = filtered_df.groupby("service")["cost_usd"].sum()
 
 st.bar_chart(service_cost)
