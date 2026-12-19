@@ -124,3 +124,25 @@ st.header("Service-wise Cloud Expenditure")
 service_cost = filtered_df.groupby("service")["cost_usd"].sum()
 
 st.bar_chart(service_cost)
+# Cloud Cost Optimization
+st.header("Cloud Cost Optimization")
+
+st.subheader("Top 3 Expensive Services")
+
+top_services = service_cost.nlargest(3)
+
+st.dataframe(top_services)
+
+st.subheader("Optimization Recommendation")
+
+if len(service_cost) > 0:
+    highest_service = service_cost.idxmax()
+    highest_cost = service_cost.max()
+
+    st.write("Most expensive service:", highest_service)
+    st.write(f"Total cost: ${highest_cost:,.2f}")
+
+    st.info(
+        "Recommendation: Review the usage of this service "
+        "and identify unused or unnecessary resources."
+    )
