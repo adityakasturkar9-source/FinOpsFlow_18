@@ -68,3 +68,8 @@ FinOpsFlow helps users understand cloud expenses through data analysis and visua
 10. Developed By
 
 Individual Project – FinOpsFlow
+
+
+Project Presentation
+
+The FinOpsFlow project presentation explains the complete development process, including project objectives, dataset preparation, data cleaning, data analysis, visualizations, interactive Streamlit dashboard, and cloud cost optimization recommendations. This documentation helps users understand the project workflow and its outcomes.
