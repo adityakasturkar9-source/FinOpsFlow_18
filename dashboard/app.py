@@ -22,15 +22,15 @@ selected_team = st.selectbox("Select Team", teams)
 services = ["All"] + sorted(df["service"].unique().tolist())
 selected_service = st.selectbox("Select Service", services)
 # Filter dataset
-filtered_df = df[
-    (df["cloud_provider"] == selected_provider) &
-    (df["team"] == selected_team) &
-    (df["service"] == selected_service)
-]
+# filtered_df = df[
+#     (df["cloud_provider"] == selected_provider) &
+#     (df["team"] == selected_team) &
+#     (df["service"] == selected_service)
+# ]
 
-# Display filtered data
-st.subheader("Filtered Cloud Cost Data")
-st.dataframe(filtered_df)
+# # Display filtered data
+# st.subheader("Filtered Cloud Cost Data")
+# st.dataframe(filtered_df)
 
 # Apply filters
 filtered_df = df.copy()
@@ -81,9 +81,10 @@ st.write("Highest spending provider:", provider_cost.idxmax())
 
 
 # Calculate KPIs
-total_cost = df["cost_usd"].sum()
-average_cost = df["cost_usd"].mean()
-total_transactions = df["transactions"].sum()
+# Calculate KPIs using filtered data
+total_cost = filtered_df["cost_usd"].sum()
+average_cost = filtered_df["cost_usd"].mean()
+total_transactions = filtered_df["transactions"].sum()
 
 # Display KPI cards
 st.header("Cloud Cost Overview")
@@ -129,9 +130,11 @@ st.header("Cloud Cost Optimization")
 
 st.subheader("Top 3 Expensive Services")
 
-top_services = service_cost.nlargest(3)
+top_services = service_cost.nlargest(3).reset_index()
 
-st.dataframe(top_services)
+top_services.columns = ["service", "cost_usd"]
+
+st.dataframe(top_services, use_container_width=True)
 
 st.subheader("Optimization Recommendation")
 
