@@ -1,31 +1,33 @@
-# FinOpsFlow Dashboard Final Validation
+# FinOpsFlow - Final Dashboard Validation
 
-## Dashboard Testing
+## Project Overview
+FinOpsFlow is a Cloud Cost Intelligence Dashboard
+developed using Python, Pandas and Streamlit.
 
-The FinOpsFlow dashboard was tested after completing
-the dashboard layout improvements.
+## Dashboard Validation
 
-## Features Verified
+The dashboard was tested to verify that all
+major features work correctly.
 
-1. Cloud provider filter.
-2. Team filter.
-3. Service filter.
-4. Filtered cloud cost data.
-5. Total cloud cost KPI.
-6. Average cloud cost KPI.
-7. Total transactions KPI.
-8. Cloud provider-wise expenditure chart.
-9. Team-wise expenditure chart.
-10. Service-wise expenditure chart.
-11. Cloud cost summary.
-12. Top 3 expensive services.
-13. Cloud cost optimization recommendation.
+## Features Tested
+1. Dashboard title and layout.
+2. Total cloud cost KPI.
+3. Average cloud cost KPI.
+4. Transaction count.
+5. Cloud provider filters.
+6. Team and service filters.
+7. Cloud expenditure visualizations.
+8. Top 3 expensive services.
+9. Cloud cost optimization recommendations.
+
+## Validation Result
+The dashboard successfully displays cloud cost
+information and allows users to filter data
+interactively.
 
 ## Conclusion
-
-The dashboard successfully displays its major
-features, including interactive filters, KPI cards,
-expenditure charts, cost summaries and optimization
-recommendations. Final validation improves the
-project documentation and supports the preparation
-of the FinOpsFlow project for submission.
+The final validation confirms that the major
+dashboard components are functioning correctly.
+FinOpsFlow provides a clear overview of cloud
+expenses and helps identify cost optimization
+opportunities.
